@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pearl Contact Book | Task 5</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-layer"></div>
+
+    <div class="main-wrapper">
+        <div class="glass-card">
+            <header>
+                <h1>✨ Contacts</h1>
+                <p>Manage your connections in style</p>
+            </header>
+
+            <div class="input-form">
+                <input type="text" id="nameInput" placeholder="Full Name">
+                <input type="text" id="phoneInput" placeholder="Phone Number">
+                <input type="email" id="emailInput" placeholder="Email Address">
+                <button onclick="addContact()">Add to List</button>
+            </div>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" onkeyup="searchContact()" placeholder="🔍 Search by name...">
+            </div>
+
+            <div class="contacts-scroll" id="contactList"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
